@@ -1,0 +1,9 @@
+{
+  "install": "npm install && npm run build",
+  "start": "node dist/server.js",
+  "watch": {
+    "restart": {
+      "include": ["src/"]
+    }
+  }
+}

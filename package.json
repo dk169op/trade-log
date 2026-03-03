@@ -1,0 +1,23 @@
+{
+  "name": "trade-log",
+  "version": "1.0.0",
+  "description": "Trade logging application with calendar views and P&L tracking",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "seed": "tsx src/seed.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "exceljs": "^4.4.0",
+    "pdfkit": "^0.17.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.10.0",
+    "@types/pdfkit": "^0.17.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
